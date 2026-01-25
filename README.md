@@ -2,7 +2,7 @@
 
 ![Attrition Dashboard 1](Atrrition1.PNG)  
 ![Attrition Dashboard 3](Attrition3.PNG)  
-
+![Attrition Model](Attrition2.PNG)  
 ## 🎥 Dashboard Walkthrough  
 [▶ Watch the demo video on LinkedIn](https://www.linkedin.com/posts/ahmed-refaat-ramadan-280049187_powerbi-dataanalytics-hranalytics-activity-7421098521920966656-D-y8?utm_source=share&utm_medium=member_android&rcm=ACoAACv3ckABikFvWT_iAiGytloTMWE8FKle5d4)
 
